@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  /* Superfícies */
+  --color-fundo: #12131c;
+  --color-card: #1c1e2b;
+  --color-borda: #2b2e42;
+
+  /* Texto */
+  --color-texto: #e8e9f3;
+  --color-suave: #a3a7c2;
+
+  /* Destaques */
+  --color-xp: #f5b83d;
+  --color-avatar: #8b7cff;
+
+  /* Atributos do avatar */
+  --color-foco: #8b7cff;
+  --color-saude: #4ade80;
+  --color-conhecimento: #f5b83d;
+  --color-disciplina: #38bdf8;
+
+  /* Tipografia */
+  --font-titulo: "Space Grotesk", sans-serif;
+  --font-corpo: "Inter", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-fundo text-texto font-corpo;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-xp;
+  }
+}
